@@ -4,19 +4,19 @@
 fastapi==0.128.0
 uvicorn[standard]==0.40.0
 pydantic==2.12.5
-python-multipart==0.0.21
+python-multipart==0.0.22
 itsdangerous==2.2.0
 
-python-socketio==5.16.0
+python-socketio==5.16.1
 python-jose==3.5.0
 cryptography
 bcrypt==5.0.0
 argon2-cffi==25.1.0
 PyJWT[crypto]==2.10.1
-authlib==1.6.6
+authlib==1.6.9
 
-requests==2.32.5
-aiohttp==3.13.2
+requests==2.33.0
+aiohttp==3.13.4
 async-timeout
 aiocache
 aiofiles
@@ -44,11 +44,11 @@ openai
 langchain==1.2.0
 langchain-community==0.4.1
 langchain-classic==1.0.1
-langchain-text-splitters==1.1.0
+langchain-text-splitters==1.1.1
 
 fake-useragent==2.2.0
 
 chromadb==1.4.0
-black==25.12.0
+black==26.3.1
 pydub
 chardet==5.2.0
